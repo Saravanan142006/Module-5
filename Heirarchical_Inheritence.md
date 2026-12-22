@@ -95,5 +95,6 @@ d.showEmployee()
 ```
 ## Sample Output
 <img width="1257" height="529" alt="449775080-45c89888-05d0-4b1f-ad2d-0e74a51cfb21" src="https://github.com/user-attachments/assets/be40cf26-cf21-4322-93ab-cdbda478c146" />
-## Result
+
+## **Result**
 Thus the program that uses Hierarchical Inheritance to input and display Employee and Patient details hase been executed successfully.
