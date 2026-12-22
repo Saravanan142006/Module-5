@@ -55,6 +55,7 @@ print(gc.getName(), gc.getAge(), gc.getLocation())
 ```
 ## Sample Output
 <img width="1255" height="244" alt="449775306-75d3d7dc-88df-4dca-92c3-6092d3fb72ed" src="https://github.com/user-attachments/assets/d7ca8d0b-eab2-4c5d-bce0-66a7aaaa5c5a" />
-## Result
+
+## **Result**
 Thus the program that uses multilevel inheritance to get and display a person’s name, age, and location executed successfully.
 
